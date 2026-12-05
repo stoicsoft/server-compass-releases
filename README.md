@@ -88,6 +88,34 @@ Older versions are on the [Releases](https://github.com/stoicsoft/server-compass
 - **Device Sync and Remote Control.** Keep your computers in step, and control Server Compass from your phone over your Wi-Fi, a Cloudflare Tunnel or Tailscale while server keys stay on the desktop.
 - **Migration.** Bring apps over from Coolify, Dokploy, RunCloud, EasyPanel, Dockge or a hand-built VPS.
 
+## Screenshots
+
+<p align="center"><img src="images/screenshots/01-apps-tab.jpg" alt="Server Compass Apps tab for a server named homelab-01, with a warning about one service running outside Server Compass, a list of system services and three running app cards" width="100%"></p>
+<p align="center"><sub><b>Apps on a server.</b> Each server opens to tabs for its apps, networking, domains, cron jobs, files, terminal, monitoring and security, and the Apps tab flags anything running outside Server Compass so you can mark it as known.</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/02-stack-wizard-templates.jpg" alt="Create Your App dialog with Templates selected as the source, 421 templates available, search filtered to the Webtop template" width="380"><br><sub><b>Stack Wizard.</b> Pick a source on the left (a template, a Git repository, an upload or a registry image) and search more than 400 templates by category.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/03-add-domain-nginx.jpg" alt="Add Domain dialog routing with nginx: an inventory note that nginx serves ports 80 and 443, a domain name field, an application port and a Let's Encrypt via Certbot option" width="380"><br><sub><b>Domains on your own proxy.</b> When nginx already serves ports 80 and 443, Server Compass adds one route beside your existing sites and can request a Let's Encrypt certificate through Certbot.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/04-offload-app.jpg" alt="Offload umami dialog showing 693 MB to free, the two container images that are removed, and the Compose file, data volume and domain that are kept" width="380"><br><sub><b>Offload an app.</b> See how much disk space an app's containers and images take before you remove them; its data, settings and domains stay on the server for a one-click reinstall.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/05-command-snippets.jpg" alt="Snippets page with a grid of saved shell commands such as Check memory usage and Check disk usage, with category filters" width="380"><br><sub><b>Command snippets.</b> Save the shell commands you keep retyping, sort them by category, and run them on any server.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/06-server-overview-disks.jpg" alt="Server Overview tab with CPU, memory, network and disk cards above a Disks and Storage list of three disks, their partitions and how full each one is" width="380"><br><sub><b>Server overview.</b> CPU, memory, network and disk use at a glance, with every disk and partition, how full it is, and a Mount button for a disk that is not mounted yet.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/07-alert-rule.jpg" alt="Create Alert Rule dialog with metric, operator, threshold, severity, duration and cooldown fields, opened over a server's Monitor tab" width="380"><br><sub><b>Alert rules.</b> Choose a metric, a threshold, a severity and a cooldown, and get notified when the alert fires and when it resolves.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/08-kubernetes-tab.jpg" alt="Kubernetes tab for a k3s server with node, pod, CPU and memory request cards, a Needs attention banner for a pending pod, and a table of workloads" width="380"><br><sub><b>Kubernetes tab.</b> On a server running k3s, k0s, MicroK8s or kubeadm, see workloads, pods and resource requests, find what needs attention, and restart, scale or roll back without kubectl.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/09-device-sync.jpg" alt="Device Sync settings with the status of a sync space called Home office and the Synced data panel: Servers and domains, Apps, Cloudflare, Portable settings, and Credentials and secrets turned off for this device" width="380"><br><sub><b>Device Sync.</b> Choose what your computers share, from servers and apps to Cloudflare tunnels; credentials and secrets stay off until you turn them on for a device.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/10-migrate-from-easypanel.jpg" alt="Migrate to ServerCompass wizard at step 3 of 6, listing three EasyPanel projects found on the server and ready to import" width="380"><br><sub><b>Migration.</b> The migration wizard scans a server run by another panel such as EasyPanel, lists the apps it found, and moves them over step by step.</sub></td>
+    <td></td>
+  </tr>
+</table>
+
 ## Updates
 
 Server Compass updates itself with [electron-updater](https://www.electron.build/docs/features/auto-update). Each release carries three update files, `latest-mac.yml`, `latest-windows.yml` and `latest-linux.yml`, which list the files for that platform with their size and SHA-512 hash; the app checks the hash before it installs an update. `latest-mac.yml` lists the macOS `.zip` and `.dmg` files, `latest-windows.yml` the `-setup.exe` installer, and `latest-linux.yml` the AppImage and `.deb`. The `.blockmap` files attached next to the macOS and Windows builds let the updater download only the parts that changed. Only published releases are served as updates, drafts are not.
