@@ -32,32 +32,28 @@ Server Compass is a desktop app for developers who run their own VPS. It connect
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.48.1](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.48.1)**, released December 4, 2026.
+**Latest: [v1.50.1](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.50.1)**, released December 7, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`Server-Compass-1-48-1-mac-arm64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.48.1/Server-Compass-1-48-1-mac-arm64.dmg) | 180 MB |
-| macOS, Intel | [`Server-Compass-1-48-1-mac-x64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.48.1/Server-Compass-1-48-1-mac-x64.dmg) | 187 MB |
-| Windows installer | [`Server-Compass-1-48-1-windows-setup.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.48.1/Server-Compass-1-48-1-windows-setup.exe) | 158 MB |
-| Windows, portable | [`Server-Compass-1-48-1-windows.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.48.1/Server-Compass-1-48-1-windows.exe) | 158 MB |
-| Linux, AppImage | [`Server-Compass-1-48-1-linux.AppImage`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.48.1/Server-Compass-1-48-1-linux.AppImage) | 176 MB |
-| Linux, Debian and Ubuntu (.deb) | [`Server-Compass-1-48-1-linux-amd64.deb`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.48.1/Server-Compass-1-48-1-linux-amd64.deb) | 132 MB |
+| macOS, Apple silicon | [`Server-Compass-1-50-1-mac-arm64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-mac-arm64.dmg) | 180 MB |
+| macOS, Intel | [`Server-Compass-1-50-1-mac-x64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-mac-x64.dmg) | 187 MB |
+| Windows installer | [`Server-Compass-1-50-1-windows-setup.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-windows-setup.exe) | 158 MB |
+| Windows, portable | [`Server-Compass-1-50-1-windows.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-windows.exe) | 158 MB |
+| Linux, AppImage | [`Server-Compass-1-50-1-linux.AppImage`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-linux.AppImage) | 176 MB |
+| Linux, Debian and Ubuntu (.deb) | [`Server-Compass-1-50-1-linux-amd64.deb`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-linux-amd64.deb) | 132 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, use the `-setup.exe` installer: the portable `.exe` is not in the update feed, so you download each new version yourself. On Linux, use the `.deb` on Debian or Ubuntu and the AppImage elsewhere.
 Older versions are on the [Releases](https://github.com/stoicsoft/server-compass-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.48.1
+## What's new in 1.50.1
 
-- **Security works where sudo asks for a password.** The Security page asks for the sudo password once and can remember it on this computer, encrypted and never synced. It works with classic sudo and with sudo-rs.
-- **Fail2Ban settings.** Configure email alerts, logging, the ban action, incremental bans, per-jail limits and custom jails, and ban or unban addresses. Changes are checked, verified after the restart, and rolled back if Fail2Ban does not come back.
-- **SSH best practices and keys.** A checklist of 15 SSH server practices, each with its current and recommended value, presets and undo. Generating a key never silently overwrites an existing one, and Install on a server adds a public key to any saved server.
-- **App ports and the firewall.** On a server with UFW active, Server Compass can open the ports an app publishes when it is deployed and close them when the app is deleted. Check access tells you whether the container, the app, UFW or an outside firewall is the reason a port cannot be reached.
-- **One MCP name for every agent.** AI agents now reach Server Compass through the bundled StoicSoft MCP gateway as `stoicsoft_servercompass`. Existing `servercompass` and `sc` entries in your agents' settings move on their own, each file backed up first.
-- **Two more templates:** Pascal Editor and Homelable.
+- **Fixed client portal setup failing on servers that use their own nginx.** When no certificate contact email is saved for the server, the dialog now asks for one (Let's Encrypt needs it for the portal's HTTPS certificate)…
+- **Fixed a client link that could not be removed after a failed setup.** Removing it no longer asks you to delete an nginx route that was never created.
 
-[Full release notes](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.48.1)
+[Full release notes](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.50.1)
 <!-- /release:notes -->
 
 ## Features
