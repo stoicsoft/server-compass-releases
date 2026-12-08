@@ -32,32 +32,27 @@ Server Compass is a desktop app for developers who run their own VPS. It connect
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.50.1](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.50.1)**, released December 7, 2026.
+**Latest: [v1.50.2](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.50.2)**, released December 8, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`Server-Compass-1-50-1-mac-arm64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-mac-arm64.dmg) | 180 MB |
-| macOS, Intel | [`Server-Compass-1-50-1-mac-x64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-mac-x64.dmg) | 187 MB |
-| Windows installer | [`Server-Compass-1-50-1-windows-setup.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-windows-setup.exe) | 158 MB |
-| Windows, portable | [`Server-Compass-1-50-1-windows.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-windows.exe) | 158 MB |
-| Linux, AppImage | [`Server-Compass-1-50-1-linux.AppImage`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-linux.AppImage) | 176 MB |
-| Linux, Debian and Ubuntu (.deb) | [`Server-Compass-1-50-1-linux-amd64.deb`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.1/Server-Compass-1-50-1-linux-amd64.deb) | 132 MB |
+| macOS, Apple silicon | [`Server-Compass-1-50-2-mac-arm64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.2/Server-Compass-1-50-2-mac-arm64.dmg) | 180 MB |
+| macOS, Intel | [`Server-Compass-1-50-2-mac-x64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.2/Server-Compass-1-50-2-mac-x64.dmg) | 187 MB |
+| Windows installer | [`Server-Compass-1-50-2-windows-setup.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.2/Server-Compass-1-50-2-windows-setup.exe) | 158 MB |
+| Windows, portable | [`Server-Compass-1-50-2-windows.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.2/Server-Compass-1-50-2-windows.exe) | 158 MB |
+| Linux, AppImage | [`Server-Compass-1-50-2-linux.AppImage`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.2/Server-Compass-1-50-2-linux.AppImage) | 176 MB |
+| Linux, Debian and Ubuntu (.deb) | [`Server-Compass-1-50-2-linux-amd64.deb`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.50.2/Server-Compass-1-50-2-linux-amd64.deb) | 132 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, use the `-setup.exe` installer: the portable `.exe` is not in the update feed, so you download each new version yourself. On Linux, use the `.deb` on Debian or Ubuntu and the AppImage elsewhere.
 Older versions are on the [Releases](https://github.com/stoicsoft/server-compass-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.50.1
+## What's new in 1.50.2
 
-- **Share a client portal for a whole app group.** Right-click a group in the Apps sidebar and choose Share client portal…
-- **A Files tab on every app page.** Opens the file browser in the app's own folder on the server, where its `docker-compose.yml` lives, and reopens on the folder you left it in, also…
-- **Apps you open stay open as project tabs.** Every app page you visit stays as a tab above the page, on the tab and folder you left it on, so you can move between projects without going back to…
-- **Client portal runtime 0.4.0.** A revoked link stays revoked even when an update to it was still being applied, an app whose containers were removed shows as unavailable instead of…
-- **A read-only preview shows only what a preview can do.** The start, restart, suspend and log controls no longer appear in the owner's preview of a link that grants them.
-- **Fixed client portal setup failing on servers that use their own nginx.** When no certificate contact email is saved for the server, the dialog now asks for one (Let's Encrypt needs it for the portal's HTTPS certificate)…
+- **The OpenCode setup in AI Access (MCP) works with OpenCode 2.** OpenCode 2.4.6 loads the Server Compass entry as it is, so there is nothing to redo when you move to OpenCode 2.
 
-[Full release notes](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.50.1)
+[Full release notes](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.50.2)
 <!-- /release:notes -->
 
 ## Features
