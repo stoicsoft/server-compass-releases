@@ -32,32 +32,29 @@ Server Compass is a desktop app for developers who run their own VPS. It connect
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.51.0](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.51.0)**, released December 28, 2026.
+**Latest: [v1.52.0](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.52.0)**, released December 29, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`Server-Compass-1-51-0-mac-arm64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.51.0/Server-Compass-1-51-0-mac-arm64.dmg) | 183 MB |
-| macOS, Intel | [`Server-Compass-1-51-0-mac-x64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.51.0/Server-Compass-1-51-0-mac-x64.dmg) | 191 MB |
-| Windows installer | [`Server-Compass-1-51-0-windows-setup.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.51.0/Server-Compass-1-51-0-windows-setup.exe) | 167 MB |
-| Windows, portable | [`Server-Compass-1-51-0-windows.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.51.0/Server-Compass-1-51-0-windows.exe) | 140 MB |
-| Linux, AppImage | [`Server-Compass-1-51-0-linux.AppImage`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.51.0/Server-Compass-1-51-0-linux.AppImage) | 175 MB |
-| Linux, Debian and Ubuntu (.deb) | [`Server-Compass-1-51-0-linux-amd64.deb`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.51.0/Server-Compass-1-51-0-linux-amd64.deb) | 132 MB |
+| macOS, Apple silicon | [`Server-Compass-1-52-0-mac-arm64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.52.0/Server-Compass-1-52-0-mac-arm64.dmg) | 184 MB |
+| macOS, Intel | [`Server-Compass-1-52-0-mac-x64.dmg`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.52.0/Server-Compass-1-52-0-mac-x64.dmg) | 191 MB |
+| Windows installer | [`Server-Compass-1-52-0-windows-setup.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.52.0/Server-Compass-1-52-0-windows-setup.exe) | 167 MB |
+| Windows, portable | [`Server-Compass-1-52-0-windows.exe`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.52.0/Server-Compass-1-52-0-windows.exe) | 140 MB |
+| Linux, AppImage | [`Server-Compass-1-52-0-linux.AppImage`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.52.0/Server-Compass-1-52-0-linux.AppImage) | 175 MB |
+| Linux, Debian and Ubuntu (.deb) | [`Server-Compass-1-52-0-linux-amd64.deb`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.52.0/Server-Compass-1-52-0-linux-amd64.deb) | 132 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, use the `-setup.exe` installer: the portable `.exe` is not in the update feed, so you download each new version yourself. On Linux, use the `.deb` on Debian or Ubuntu and the AppImage elsewhere.
 Older versions are on the [Releases](https://github.com/stoicsoft/server-compass-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.51.0
+## What's new in 1.52.0
 
-- **Run scheduled backups on the server itself.** In the server's Backups settings, set Runs from to The server and choose Install on server.
-- **See each app's domains in the Apps list.** The table has a Domain column and the cards show the same links, including Cloudflare Tunnel hostnames that are serving.
-- **Search apps by domain.** The search box now matches domains as well as names and source types.
-- **A new lighthouse icon.** On macOS, Windows and Linux, and a redesigned macOS install window.
-- **The Dock icon shows when work is running.** On macOS it lights up during deploys, builds, backups and migrations.
-- **Older backups are kept until a new one is complete.** When a database dump, an archive or an upload fails, or Docker does not answer, the backup is marked incomplete and nothing older is deleted.
+- **Prices and bundles come from the StoicSoft store.** The License page and the upgrade prompts show today's price for Server Compass and for each bundle that includes it.
+- **Owners see what more costs.** The License page shows what an extra device or another app costs for your license.
+- **Purchases go through the store.** Buy and renew buttons open the store's checkout.
 
-[Full release notes](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.51.0)
+[Full release notes](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.52.0)
 <!-- /release:notes -->
 
 ## Features
