@@ -1,33 +1,126 @@
 <p align="center">
-  <a href="https://servercompass.app"><img src="images/banner.png" alt="Server Compass: Take a server from empty to serving, then keep it that way." width="100%"></a>
+  <a href="https://servercompass.app"><img src="images/readme/hero.webp" alt="Server Compass: Run your apps on your own server, without living in the terminal. A stone lighthouse with a compass for a lamp stands in the sea in front of the app, which lists six servers." width="100%"></a>
 </p>
 
 <h1 align="center">Server Compass</h1>
 
-<p align="center"><strong>Take a server from empty to serving, then keep it that way.</strong></p>
+<p align="center"><strong>Put your apps on a cheap server and look after them from your desktop.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/stoicsoft/server-compass-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/stoicsoft/server-compass-releases?label=latest&color=2F6B4F"></a>
-  <img alt="Platforms" src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-2F6B4F">
+  <a href="https://github.com/stoicsoft/server-compass-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/stoicsoft/server-compass-releases?label=latest&style=for-the-badge&labelColor=24292F&color=1E40AF" height="28"></a>
+  <a href="#download"><img alt="For macOS, Windows and Linux" src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-1E40AF?style=for-the-badge" height="28"></a>
+  <a href="https://github.com/stoicsoft/server-compass-releases"><img alt="Stars" src="https://img.shields.io/github/stars/stoicsoft/server-compass-releases?label=%E2%98%85%20Stars&style=for-the-badge&labelColor=24292F&color=1E40AF" height="28"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/stoicsoft/server-compass-releases/releases/latest"><strong>Download</strong></a>
+  <a href="#download"><strong>Download</strong></a>
   &nbsp;·&nbsp;
   <a href="https://servercompass.app">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://servercompass.app/docs">Docs</a>
   &nbsp;·&nbsp;
   <a href="https://servercompass.app/changelog">Changelog</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/stoicsoft/server-compass-releases/issues">Report an issue</a>
+  &nbsp;·&nbsp;
+  <a href="https://stoicsoft.com/discord">Discord</a>
 </p>
 
----
+Rent a server anywhere, give Server Compass the login, and deploy your app from Git with a domain and HTTPS. It works over SSH, so no control panel runs on the server. Backups, alerts, firewall, databases and logs are in the same window. Your keys stay on your computer.
 
-Server Compass is a desktop app for developers who run their own VPS. It connects to your servers over SSH and keeps every app, domain, secret and alert in one window on your computer. You deploy from a Git repository, a Docker image or one of 400+ templates, put it behind a domain with SSL, and then monitor, secure and back up the server from the same place.
+> [!TIP]
+> **Is Server Compass useful to you? Press Star at the top of this page.** It helps other people find it. To hear about new versions, choose **Watch → Custom → Releases**.
 
-- **No control panel on your server.** The server runs Docker, a proxy and your apps. The monitoring agent, the Auto Deploy service and the client portal are opt-in.
-- **Your keys stay on your computer.** SSH keys, environment files and history are stored locally, and the .env Vault is encrypted with AES-256-GCM.
-- **Free for one server.** Pro is a one-time license, not a subscription.
+## What it does
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://servercompass.app/docs/en/deploy-from-github"><img src="images/readme/apps.webp" alt="Seven apps run on a server called production: n8n, a blog, Plausible, a shop and more" width="100%"></a>
+
+#### [Deploy](https://servercompass.app/docs/en/deploy-from-github)
+
+**From a Git repository to a running app.**
+
+- GitHub, GitLab, Gitea, a Docker image, a Compose file or 400+ templates.
+- Build on the server, on your computer or in GitHub Actions.
+- No downtime, and one click to go back.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://servercompass.app/docs/en/adding-domain"><img src="images/readme/domains.webp" alt="Four domains with HTTPS, and two certificates that renew on their own" width="100%"></a>
+
+#### [Domains](https://servercompass.app/docs/en/adding-domain)
+
+**Your own domain, with HTTPS.**
+
+- Certificates are made and renewed for you.
+- It checks your DNS before you go live.
+- Or keep the Nginx or Caddy you already have.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://servercompass.app/docs/en/server-backups"><img src="images/readme/backups.webp" alt="Automatic backups every night at 02:30, made by the server itself, with the last 14 kept" width="100%"></a>
+
+#### [Backups](https://servercompass.app/docs/en/server-backups)
+
+**Copies you can restore from.**
+
+- To S3, R2, B2 or your own SFTP server.
+- They can run on the server, also when your computer is off.
+- Build a whole server again from a snapshot.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://servercompass.app/docs/en/monitoring-setup"><img src="images/readme/monitor.webp" alt="A server at a glance: processor, memory, network and two disks, one of them 76 percent full" width="100%"></a>
+
+#### [Monitor](https://servercompass.app/docs/en/monitoring-setup)
+
+**Know it before your users do.**
+
+- Processor, memory, disks and network at a glance.
+- Alerts to Slack, Discord, Basecamp, email or a webhook.
+- Firewall, blocked log-ins and SSH settings on one page.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://servercompass.app/docs/en/kubernetes"><img src="images/readme/kubernetes.webp" alt="The Kubernetes tab shows one workload that has too little memory to start" width="100%"></a>
+
+#### [Kubernetes](https://servercompass.app/docs/en/kubernetes)
+
+**See your cluster, and what is wrong with it.**
+
+- Sets up k3s on one server for you.
+- Or connects to k3s, k0s, MicroK8s or kubeadm.
+- Shows what needs attention first.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://servercompass.app/docs/en/server-migration"><img src="images/readme/migrate.webp" alt="A move from EasyPanel: three apps were found and are ready to import" width="100%"></a>
+
+#### [Move in](https://servercompass.app/docs/en/server-migration)
+
+**Bring the apps you already run.**
+
+- From Coolify, Dokploy, RunCloud, EasyPanel or Dockge.
+- Or from a server you set up by hand.
+- It finds your apps, and you pick what comes along.
+
+</td>
+</tr>
+</table>
+
+Also here: a terminal, a file browser, databases, cron jobs, an encrypted place for `.env` files, a branch at its own address before it goes live, and a private status page for each client. [See all 157 features](https://servercompass.app/features)
 
 ## Download
 
@@ -44,8 +137,27 @@ Server Compass is a desktop app for developers who run their own VPS. It connect
 | Linux, Debian and Ubuntu (.deb) | [`Server-Compass-1-52-0-linux-amd64.deb`](https://github.com/stoicsoft/server-compass-releases/releases/download/v1.52.0/Server-Compass-1-52-0-linux-amd64.deb) | 132 MB |
 <!-- /release:download -->
 
-On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, use the `-setup.exe` installer: the portable `.exe` is not in the update feed, so you download each new version yourself. On Linux, use the `.deb` on Debian or Ubuntu and the AppImage elsewhere.
 Older versions are on the [Releases](https://github.com/stoicsoft/server-compass-releases/releases) page.
+
+<details>
+<summary><strong>Which file do I need?</strong></summary>
+<br>
+
+- **Mac:** `mac-arm64.dmg` for Apple silicon (M1 and later), `mac-x64.dmg` for Intel. macOS 13 or later.
+- **Windows:** the `windows-setup.exe`, for 64-bit Windows 10 or 11. The other `.exe` runs without installing, but doesn't update itself.
+- **Ubuntu or Debian:** the `.deb`. Ubuntu 20.04, Debian 11 or later.
+- **Other Linux systems:** the AppImage.
+- The `.zip` and `.blockmap` files are for the updater inside the app. You don't need them.
+
+</details>
+
+<details>
+<summary><strong>Which servers work?</strong></summary>
+<br>
+
+Any Linux server you can reach over SSH, from any company, or a computer at home. For a new one, take Ubuntu 22.04 or 24.04 with at least 2 GB of memory and a public IPv4 address. You don't need to log in as root: a user with sudo is enough. Server Compass installs Docker for you.
+
+</details>
 
 <!-- release:notes -->
 ## What's new in 1.52.0
@@ -57,99 +169,44 @@ Older versions are on the [Releases](https://github.com/stoicsoft/server-compass
 [Full release notes](https://github.com/stoicsoft/server-compass-releases/releases/tag/v1.52.0)
 <!-- /release:notes -->
 
-## Features
+## Let your own agent use it
 
-### Deploy
+Server Compass is also an MCP server, so Claude Code, Codex and Cursor can look after your servers. You ask:
 
-- **Stack Wizard.** Deploy from GitHub, GitLab, Gitea, Forgejo, any public Git URL, a Docker image or a compose file, or pick from 400+ one-click templates. Static and PHP sites need no Git at all.
-- **Build where you want.** Build on the VPS, in GitHub Actions, on your own computer, or pull from a registry. Redeploys are zero-downtime, and Auto Deploy ships every push to your branch while your laptop sleeps.
-- **Domains and SSL.** Route a domain through Traefik with a Let's Encrypt certificate, or through the Nginx or Caddy you already run. DNS is checked before you go live, and Cloudflare Tunnel publishes an app without opening a port.
-- **Rollback and drift protection.** Roll back to any earlier deployment. If someone edited the server by hand, the redeploy stops and shows you the diff.
+> The blog is slow. Look at its logs, and restart it if you have to.
 
-### Operate
+You give each agent a level. **Read** only looks. **Operate** can restart an app, **Deploy** can put a new one online, and **Danger** can delete things and run commands. You can limit an agent to some servers, and it never gets your SSH keys. [How to set it up](https://servercompass.app/docs/en/ai-mcp)
 
-- **Apps.** Start, stop and restart containers, read their logs, set CPU and memory limits, and offload a rarely used app to free disk space, then reinstall it at the exact versions it ran.
-- **Terminal, files, cron and databases.** A full SSH terminal per server with snippets and session replay, a file browser and editor, readable cron jobs with run history, and a database browser for PostgreSQL, MySQL, MongoDB and Redis.
-- **Monitoring and alerts.** Alert rules on CPU, memory, disk and load, sent to Slack, Discord, email or your own webhook, with metric history kept on the server.
-- **Backups and snapshots.** Scheduled server backups to your own S3-compatible storage, plus snapshots you can restore or rebuild a whole server from.
-- **Kubernetes.** A Kubernetes tab for servers running k3s, k0s, MicroK8s or kubeadm, and a guided single-node k3s install.
+## Free, or $58 once
 
-### Secure
+| | Free, with no end date | Pro |
+|---|---|---|
+| **Servers** | 1 | No limit |
+| **Deployed apps** | 1 | No limit |
+| **Domains** | 1 | No limit |
+| **Cron jobs** | 5 | No limit |
+| **Saved command logs** | 20 | No limit |
+| **Setting up databases** | No | Yes |
+| **The terminal** | Yes | Yes |
 
-- **Security tab.** An audit score with recommendations, UFW firewall rules, Fail2Ban brute-force protection, SSH hardening with backups you can restore, and a sudo user instead of root.
+Pro is $58 once for one computer, $98 for three and $138 for five, in any mix of Mac, Windows and Linux, with a year of updates. After that the version you have keeps working, and another year is $29 if you want it. You can get your money back in the first 7 days. [See the price](https://servercompass.app/pricing)
 
-### Work with others
-
-- **AI Access (MCP).** Let Claude Code, Codex, Cursor and other AI tools manage your servers through a local endpoint. Each token carries access levels (Read, Operate, Deploy, Danger), can be limited to chosen servers, and every call is logged.
-- **Team workspaces.** Share a server or a single app without sharing its password, with roles, expiring access and live shared terminals. The workspace lives encrypted in storage you own: Cloudflare R2, AWS S3 or MinIO.
-- **Device Sync and Remote Control.** Keep your computers in step, and control Server Compass from your phone over your Wi-Fi, a Cloudflare Tunnel or Tailscale while server keys stay on the desktop.
-- **Migration.** Bring apps over from Coolify, Dokploy, RunCloud, EasyPanel, Dockge or a hand-built VPS.
-
-## Screenshots
-
-<p align="center"><img src="images/screenshots/01-apps-tab.jpg" alt="Server Compass Apps tab for a server named homelab-01, with a warning about one service running outside Server Compass, a list of system services and three running app cards" width="100%"></p>
-<p align="center"><sub><b>Apps on a server.</b> Each server opens to tabs for its apps, networking, domains, cron jobs, files, terminal, monitoring and security, and the Apps tab flags anything running outside Server Compass so you can mark it as known.</sub></p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="images/screenshots/02-stack-wizard-templates.jpg" alt="Create Your App dialog with Templates selected as the source, 421 templates available, search filtered to the Webtop template" width="380"><br><sub><b>Stack Wizard.</b> Pick a source on the left (a template, a Git repository, an upload or a registry image) and search more than 400 templates by category.</sub></td>
-    <td width="50%" valign="top"><img src="images/screenshots/03-add-domain-nginx.jpg" alt="Add Domain dialog routing with nginx: an inventory note that nginx serves ports 80 and 443, a domain name field, an application port and a Let's Encrypt via Certbot option" width="380"><br><sub><b>Domains on your own proxy.</b> When nginx already serves ports 80 and 443, Server Compass adds one route beside your existing sites and can request a Let's Encrypt certificate through Certbot.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><img src="images/screenshots/04-offload-app.jpg" alt="Offload umami dialog showing 693 MB to free, the two container images that are removed, and the Compose file, data volume and domain that are kept" width="380"><br><sub><b>Offload an app.</b> See how much disk space an app's containers and images take before you remove them; its data, settings and domains stay on the server for a one-click reinstall.</sub></td>
-    <td width="50%" valign="top"><img src="images/screenshots/05-command-snippets.jpg" alt="Snippets page with a grid of saved shell commands such as Check memory usage and Check disk usage, with category filters" width="380"><br><sub><b>Command snippets.</b> Save the shell commands you keep retyping, sort them by category, and run them on any server.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><img src="images/screenshots/06-server-overview-disks.jpg" alt="Server Overview tab with CPU, memory, network and disk cards above a Disks and Storage list of three disks, their partitions and how full each one is" width="380"><br><sub><b>Server overview.</b> CPU, memory, network and disk use at a glance, with every disk and partition, how full it is, and a Mount button for a disk that is not mounted yet.</sub></td>
-    <td width="50%" valign="top"><img src="images/screenshots/07-alert-rule.jpg" alt="Create Alert Rule dialog with metric, operator, threshold, severity, duration and cooldown fields, opened over a server's Monitor tab" width="380"><br><sub><b>Alert rules.</b> Choose a metric, a threshold, a severity and a cooldown, and get notified when the alert fires and when it resolves.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><img src="images/screenshots/08-kubernetes-tab.jpg" alt="Kubernetes tab for a k3s server with node, pod, CPU and memory request cards, a Needs attention banner for a pending pod, and a table of workloads" width="380"><br><sub><b>Kubernetes tab.</b> On a server running k3s, k0s, MicroK8s or kubeadm, see workloads, pods and resource requests, find what needs attention, and restart, scale or roll back without kubectl.</sub></td>
-    <td width="50%" valign="top"><img src="images/screenshots/09-device-sync.jpg" alt="Device Sync settings with the status of a sync space called Home office and the Synced data panel: Servers and domains, Apps, Cloudflare, Portable settings, and Credentials and secrets turned off for this device" width="380"><br><sub><b>Device Sync.</b> Choose what your computers share, from servers and apps to Cloudflare tunnels; credentials and secrets stay off until you turn them on for a device.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><img src="images/screenshots/10-migrate-from-easypanel.jpg" alt="Migrate to ServerCompass wizard at step 3 of 6, listing three EasyPanel projects found on the server and ready to import" width="380"><br><sub><b>Migration.</b> The migration wizard scans a server run by another panel such as EasyPanel, lists the apps it found, and moves them over step by step.</sub></td>
-    <td></td>
-  </tr>
-</table>
+There is no price per server or per app. What you pay for the server itself goes to the company you rent it from.
 
 ## Updates
 
-Server Compass updates itself with [electron-updater](https://www.electron.build/docs/features/auto-update). Each release carries three update files, `latest-mac.yml`, `latest-windows.yml` and `latest-linux.yml`, which list the files for that platform with their size and SHA-512 hash; the app checks the hash before it installs an update. `latest-mac.yml` lists the macOS `.zip` and `.dmg` files, `latest-windows.yml` the `-setup.exe` installer, and `latest-linux.yml` the AppImage and `.deb`. The `.blockmap` files attached next to the macOS and Windows builds let the updater download only the parts that changed. Only published releases are served as updates, drafts are not.
+Server Compass updates itself. It reads the update file of the latest release here and checks each download against its SHA-512 before it installs anything.
 
-## System requirements
+## Help
 
-**Desktop app**
-
-| Platform | Requirement |
-|---|---|
-| macOS | macOS 13 Ventura or later, Apple silicon or Intel. Older Macs are not offered updates. |
-| Windows | Windows 10 or 11, 64-bit |
-| Linux | Ubuntu 20.04 or later, Debian 11 or later |
-
-**Servers it manages:** any Linux VPS you can reach over SSH. For a new server, Ubuntu 22.04 or 24.04 with at least 2 GB of RAM and a public IPv4 address is recommended. You can sign in as a sudo user; root is not required. Server Compass installs Docker for you.
-
-## Pricing
-
-| | Free | Pro |
-|---|---|---|
-| Price | $0, no time limit | One-time: $29 for 1 device, $59 for 3, $89 for 5 |
-| Servers | 1 | Unlimited |
-| Active deployments | 1 | Unlimited |
-| Domains | 1 | Unlimited |
-| Cron jobs | 5 | Unlimited |
-| Saved command logs | 20 | Unlimited |
-| Database provisioning | No | Yes |
-
-Both plans include full terminal access. Every Pro license includes 12 months of updates; when that window ends, the version you have keeps working. There is a 7-day money-back guarantee, and a StoicSoft bundle key activates Pro too. See [servercompass.app/pricing](https://servercompass.app/pricing).
-
-## Support
-
-- **Bugs and requests:** [GitHub Issues](https://github.com/stoicsoft/server-compass-releases/issues)
-- **Feedback:** [feedback.stoicsoft.com](https://feedback.stoicsoft.com)
-- **Documentation:** [servercompass.app/docs](https://servercompass.app/docs)
-- **Community:** [Discord](https://discord.gg/666g8mBu5d)
+- **Something is broken, or missing?** [Open an issue](https://github.com/stoicsoft/server-compass-releases/issues), or post on the [feedback board](https://feedback.stoicsoft.com), where you can also vote on what comes next.
+- **A question about your key?** Write to [hello@stoicsoft.com](mailto:hello@stoicsoft.com).
+- **Want to talk?** Join the [Discord](https://stoicsoft.com/discord).
 
 ---
 
-<p align="center">Made by <a href="https://stoicsoft.com">StoicSoft</a> · This repository hosts installers and the update feed; the source code lives elsewhere.</p>
+<p align="center">
+  Made by <a href="https://stoicsoft.com">StoicSoft</a> in Nha Trang, Vietnam. This repository holds the installers and the update feed. The app is not open source.
+  <br>
+  Also from us: <a href="https://github.com/stoicsoft/1devtool-releases">1DevTool</a> · <a href="https://github.com/stoicsoft/1aivault-releases">1AIVault</a> · <a href="https://github.com/stoicsoft/1mediatool-releases">1MediaTool</a> · <a href="https://github.com/stoicsoft/1marketing-tool-release">1MarketingTool</a> · <a href="https://github.com/stoicsoft/1machinetool-releases">1MachineTool</a>
+</p>
